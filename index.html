@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Love 💙</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating soft blobs -->
+  <div class="blob blob-blue"></div>
+  <div class="blob blob-yellow"></div>
+  <div class="blob blob-red"></div>
+
+  <!-- MUSIC TOGGLE -->
+<button class="music-btn" id="musicBtn" aria-label="Toggle music">
+  ▶ Music
+</button>
+
+<audio id="bgMusic" loop>
+  <source src="assets/music.mp3" type="audio/mpeg" />
+</audio>
+
+
+  <!-- HEADER -->
+  <header class="hero">
+    <div class="hero-content reveal">
+      <p class="tag">Monthsary x Valentine</p>
+      <h1>Hi, <span class="name">My Love</span> 💙</h1>
+      <p class="subtitle">
+        I made this little website just for you.
+        Scroll slowly… I put my heart here.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn primary" id="openLetterBtn">Open Letter</button>
+        <button class="btn ghost" id="scrollBtn">Go to Memories</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- LOVE LETTER MODAL -->
+    <div class="modal" id="letterModal">
+      <div class="modal-card">
+        <div class="modal-top">
+          <h2>My Letter 💌</h2>
+          <button class="close" id="closeLetterBtn">✕</button>
+        </div>
+
+        <div class="letter">
+        <p>
+            Hi Love, Happy 6th Monthsary and Happy Valentine’s Day to us!!
+            I made this little website for you, Tricia Mae Jipay
+            because I wanted to give you something that lasts.
+            Not just promises, not just gifts, but a love that no other
+            thing can make it wash away.
+        </p>
+
+        <p>
+            Since July 14, 2025, you’ve become my favorite part of my days.
+            Thank you for loving me, understanding me, and staying with me.
+            I know i've been hard to understand lately, I'm trying.
+            I am also very sorry that i've hurt you, and made you feel,
+            small. 6 months is not that long but the love, care, and effort
+            we put in our relationship reflects a big understanding.
+        </p>
+
+
+        <p>
+            I’m proud of you always, and I’ll keep choosing you —
+            in the soft days and even in the hard ones. May we stay
+            strong and consistent until the end. May God also guide us
+            in every single step of the way. Ikaw lang Jipay! 
+        </p>
+
+        <p class="signature">
+            — Yours always, with love 💙💛❤️
+        </p>
+      </div>
+      </div>
+    </div>
+
+    <!-- SECTION: QUICK NOTES -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Three Things I Love About You</h2>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <h3>1) Your Heart</h3>
+            <p>
+              You’re kind even when life gets heavy. You love deeply and sincerely.
+            </p>
+          </div>
+
+          <div class="card reveal">
+            <h3>2) Your Strength</h3>
+            <p>
+              You keep going even when you’re tired — and I admire you for that.
+            </p>
+          </div>
+
+          <div class="card reveal">
+            <h3>3) Your Smile</h3>
+            <p>
+              It’s honestly my favorite view. It makes everything feel okay.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: MONTHSARY COUNTER -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Since July 14, 2025 💙</h2>
+    <p class="section-subtitle reveal">
+      Every day with you, Love, is something I’m thankful for.
+    </p>
+
+    <div class="counter-card reveal">
+      <div class="counter-big" id="daysCount">0</div>
+      <div class="counter-label">days together</div>
+
+      <div class="counter-mini">
+        <div class="mini">
+          <span id="monthsCount">0</span>
+          <small>months</small>
+        </div>
+        <div class="mini">
+          <span id="weeksCount">0</span>
+          <small>weeks</small>
+        </div>
+        <div class="mini">
+          <span id="hoursCount">0</span>
+          <small>hours</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+   <!-- SECTION: MEMORIES (PORTRAIT PHOTOS) -->
+<section class="section alt" id="memories">
+  <div class="container">
+    <h2 class="section-title reveal">Our Little Memories 📸</h2>
+    <p class="section-subtitle reveal">
+      Moments I want to keep with you, Love.
+    </p>
+
+    <div class="portrait-gallery">
+
+      <div class="portrait-card reveal" data-message="This moment made me realize I’m lucky to have you. 💙">
+        <img src="assets/pic1.jpg" alt="Memory 1">
+      </div>
+
+      <div class="portrait-card reveal" data-message="I love how natural everything feels when I’m with you. 💛">
+        <img src="assets/pic2.jpg" alt="Memory 2">
+      </div>
+
+      <div class="portrait-card reveal" data-message="You make even ordinary days special. ❤️">
+        <img src="assets/pic3.jpg" alt="Memory 3">
+      </div>
+
+      <div class="portrait-card reveal" data-message="One of my favorite smiles in the world. 💙">
+        <img src="assets/pic4.jpg" alt="Memory 4">
+      </div>
+
+      <div class="portrait-card reveal" data-message="I feel safe and happy here with you. 💛">
+        <img src="assets/pic5.jpg" alt="Memory 5">
+      </div>
+
+      <div class="portrait-card reveal" data-message="I want more moments like this with you. ❤️">
+        <img src="assets/pic6.jpg" alt="Memory 6">
+      </div>
+
+      <div class="portrait-card reveal" data-message="This is one of those memories I’ll never forget. 💙">
+        <img src="assets/pic7.jpg" alt="Memory 7">
+      </div>
+
+      <div class="portrait-card reveal" data-message="You’re always my favorite view. 💛">
+        <img src="assets/pic8.jpg" alt="Memory 8">
+      </div>
+
+      <div class="portrait-card reveal" data-message="Still you. Still us. ❤️">
+        <img src="assets/pic9.jpg" alt="Memory 9">
+      </div>
+
+      <div class="portrait-card reveal" data-message="Thank you for choosing me every day. 💙💛❤️">
+        <img src="assets/pic10.jpg" alt="Memory 10">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- SECTION: TIMELINE -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">A Small Timeline ⏳</h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="dot"></div>
+            <div class="content">
+              <h3>The Day We Started</h3>
+              <p>Everything became softer and brighter.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="dot"></div>
+            <div class="content">
+              <h3>Our First Monthsary</h3>
+              <p>I knew I wanted to keep building this with you.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="dot"></div>
+            <div class="content">
+              <h3>Today</h3>
+              <p>
+                Still you. Still us. Still my favorite.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- SECTION: INTERACTIVE PROMISES -->
+<section class="section alt">
+  <div class="container">
+    <h2 class="section-title reveal">Tap to Reveal 💫</h2>
+    <p class="section-subtitle reveal">
+      Small promises I want to keep for you, Love.
+    </p>
+
+    <div class="promise-grid">
+
+      <button class="promise reveal" data-hidden="I’ll always choose you.">
+        Tap to reveal 💙
+      </button>
+
+      <button class="promise reveal" data-hidden="I’ll listen, even when it’s hard.">
+        Tap to reveal 💛
+      </button>
+
+      <button class="promise reveal" data-hidden="I’ll be your safe place.">
+        Tap to reveal ❤️
+      </button>
+
+      <button class="promise reveal" data-hidden="I’ll celebrate your wins.">
+        Tap to reveal 💙
+      </button>
+
+      <button class="promise reveal" data-hidden="I’ll stay consistent.">
+        Tap to reveal 💛
+      </button>
+
+      <button class="promise reveal" data-hidden="I’ll love you gently.">
+        Tap to reveal ❤️
+      </button>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container reveal">
+        <p class="final-line">
+          Happy Monthsary & Valentine’s, my love. 💙💛❤️
+        </p>
+        <p class="small">
+          Made with love (and code) by me.
+        </p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
